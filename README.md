@@ -1,182 +1,93 @@
-# 🧬 Aging Cure AI Agent System
+# CureForge AI
 
-An autonomous multi-agent AI research platform that runs biomedical simulations, searches live clinical trial databases, and synthesizes findings into cure hypotheses for aging-related diseases.
 
----
 
-## Overview
+## Getting started
 
-The system runs **10 parallel AI agents** continuously. Each agent executes a different prediction model or simulation. A central **General Agent** aggregates all findings using **Google Gemini on Vertex AI**, scores confidence of cure hypotheses, and surfaces results on a live Streamlit dashboard.
+To make it easy for you to get started with GitLab, here's a list of recommended next steps.
 
-Live data is pulled from **ClinicalTrials.gov** and **PubMed / NCBI** in real time.
+Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
 
----
+## Add your files
 
-## Architecture
-
-| Component | Technology | Port |
-|-----------|-----------|------|
-| Agent System | Python 3.11 + Docker | 9090 |
-| Dashboard | Streamlit | 8501 |
-| Redis | Redis 7 (message bus) | 6379 |
-| Prometheus | Metrics | 9091 |
-| AI Engine | Google Gemini via Vertex AI | — |
-
----
-
-## The 10 Simulation Agents
-
-| Agent | Script | Task |
-|-------|--------|------|
-| agent_000 | sim_000 | Core aging: NAD+, senolytics, mTOR |
-| agent_001 | 21_MIMIC_III_Mortality_Prediction.py | In-hospital mortality (XGBoost) |
-| agent_002 | 22_Psilocybin_HeartRate_Prediction.py | Psilocybin cardiac safety |
-| agent_003 | 23_Toxicity_Prediction.py | Compound toxicity screening |
-| agent_004 | 24_Clinical_Trial_Outcome_Prediction.py | Trial success prediction |
-| agent_005 | 25_Framingham_CHD_Prediction.py | 10-year CHD risk |
-| agent_006 | 26_Bells_Palsy_Recovery_Prediction.py | Recovery RCT prediction |
-| agent_007 | 27_COVID_Trial_Success_Prediction.py | COVID trial success v1 |
-| agent_008 | 28_COVID_Trial_Success_Prediction_v2.py | COVID trial success v2 |
-| agent_009 | 29_Adverse_Event_Prediction.py | Adverse event risk |
-
----
-
-## Prerequisites
-
-- Docker Desktop (Windows/Mac) or Docker Engine (Linux)
-- Docker Compose v2+
-- Google Cloud project with **Vertex AI API enabled**
-- Service account JSON key with **Vertex AI User** role
-
----
-
-## Setup
-
-### 1. Clone the repository
-
-```bash
-git clone https://gitlab.com/your-org/aging-cure-agents.git
-cd aging-cure-agents
-```
-
-### 2. Add your service account key
-
-Create a `credentials/` folder and add your Google Cloud service account key:
+* [Create](https://docs.gitlab.com/user/project/repository/web_editor/#create-a-file) or [upload](https://docs.gitlab.com/user/project/repository/web_editor/#upload-a-file) files
+* [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
 
 ```
-credentials/
-  service-account.json   ← your key file here
+cd existing_repo
+git remote add origin https://gitlab.com/teterin/cureforge-ai.git
+git branch -M main
+git push -uf origin main
 ```
 
-To get this file:
-1. Go to [console.cloud.google.com](https://console.cloud.google.com)
-2. **IAM & Admin → Service Accounts → Create Service Account**
-3. Grant role: **Vertex AI User**
-4. **Keys tab → Add Key → Create new key → JSON**
-5. Download and rename to `service-account.json`
+## Integrate with your tools
 
-> ⚠️ This file is in `.gitignore` — it will never be committed to git.
+* [Set up project integrations](https://gitlab.com/teterin/cureforge-ai/-/settings/integrations)
 
-### 3. Configure environment
+## Collaborate with your team
 
-```bash
-cp .env.example .env
-```
+* [Invite team members and collaborators](https://docs.gitlab.com/user/project/members/)
+* [Create a new merge request](https://docs.gitlab.com/user/project/merge_requests/creating_merge_requests/)
+* [Automatically close issues from merge requests](https://docs.gitlab.com/user/project/issues/managing_issues/#closing-issues-automatically)
+* [Enable merge request approvals](https://docs.gitlab.com/user/project/merge_requests/approvals/)
+* [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
 
-Edit `.env` with your real values:
+## Test and Deploy
 
-```env
-LLM_PROVIDER=vertex
-GOOGLE_CLOUD_PROJECT=your-actual-project-id
-VERTEX_LOCATION=us-central1
-GEMINI_MODEL=gemini-2.5-pro
-GOOGLE_APPLICATION_CREDENTIALS=/app/credentials/service-account.json
-```
+Use the built-in continuous integration in GitLab.
 
-### 4. Generate datasets (first time only)
+* [Get started with GitLab CI/CD](https://docs.gitlab.com/ci/quick_start/)
+* [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/user/application_security/sast/)
+* [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/topics/autodevops/requirements/)
+* [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/user/clusters/agent/)
+* [Set up protected environments](https://docs.gitlab.com/ci/environments/protected_environments/)
 
-```bash
-python agents/generate_all_datasets.py
-```
+***
 
-### 5. Start the system
+# Editing this README
 
-```bash
-docker compose up --build -d
-```
+When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
 
-### 6. Open the dashboard
+## Suggestions for a good README
 
-```
-http://localhost:8501
-```
+Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
 
----
+## Name
+Choose a self-explaining name for your project.
 
-## Configuration
+## Description
+Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
 
-Key settings in `config/settings.yaml`:
+## Badges
+On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
 
-| Setting | Default | Description |
-|---------|---------|-------------|
-| `llm.provider` | `vertex` | vertex / google-genai / mock |
-| `llm.model` | `gemini-2.5-pro` | Gemini model |
-| `cure_confidence_threshold` | `0.75` | Min score to emit a Cure Finding |
-| `cure_confidence_use_llm` | `true` | Use AI to score plausibility |
+## Visuals
+Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
 
----
+## Installation
+Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
 
-## Monitoring
+## Usage
+Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
 
-| URL | Purpose |
-|-----|---------|
-| `http://localhost:8501` | Live dashboard |
-| `http://localhost:9091` | Prometheus metrics |
-| `http://localhost:9090/health` | Health check |
+## Support
+Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
 
----
+## Roadmap
+If you have ideas for releases in the future, it is a good idea to list them in the README.
 
-## Project Structure
+## Contributing
+State if you are open to contributions and what your requirements are for accepting them.
 
-```
-aging-cure-agents/
-├── agents/          — 9 simulation scripts + datasets
-├── src/             — Core system (agents, LLM, memory, resilience)
-├── dashboard/       — Streamlit dashboard
-├── config/          — settings.yaml
-├── simulations/     — JSON configs mapping agents to scripts
-├── credentials/     — GCP service account key (gitignored)
-├── data/            — Runtime data (gitignored)
-├── docker-compose.yml
-├── Dockerfile
-└── .env             — Secrets (gitignored)
-```
+For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
 
----
+You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
 
-## Troubleshooting
+## Authors and acknowledgment
+Show your appreciation to those who have contributed to the project.
 
-| Symptom | Fix |
-|---------|-----|
-| `GOOGLE_CLOUD_PROJECT not set` | Add to `.env` |
-| `403 Permission denied` | Add Vertex AI User role to service account |
-| `credentials not found` | Check `credentials/service-account.json` exists |
-| `429 RESOURCE_EXHAUSTED` | Upgrade GCP quota or switch model |
-| Dashboard shows 0 agents | Run `docker ps` — all 4 containers must be running |
-| `clinical_trials.csv not found` | Run `python agents/generate_all_datasets.py` |
+## License
+For open source projects, say how it is licensed.
 
----
-
-## Development Mode (No Vertex AI)
-
-For local testing without a GCP account, use the free Google AI Studio API:
-
-```env
-LLM_PROVIDER=google-genai
-GEMINI_API_KEY=your-key-from-aistudio.google.com
-GEMINI_MODEL=gemini-2.0-flash-lite
-```
-
----
-
-*Private repository — All rights reserved.*
+## Project status
+If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
