@@ -1,0 +1,8 @@
+# Prometheus scrape config for agent system metrics
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: 'agent-system'
+    static_configs:
+      - targets: ['agent-system:9090']

@@ -1,0 +1,16 @@
+{
+  "id": "sim_000",
+  "type": "retrospective",
+  "disease_or_focus": "aging",
+  "results_known": true,
+  "payload": {
+    "trial_id": "EXAMPLE-001",
+    "phase": 2,
+    "primary_endpoint": "biomarker_change",
+    "n_patients": 100
+  },
+  "metadata": {
+    "source": "example",
+    "retrospective": true
+  }
+}

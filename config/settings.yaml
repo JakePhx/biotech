@@ -1,0 +1,128 @@
+# AI Agent System for Aging Cure Research - Full Configuration
+# Use env vars to override: LLM_API_KEY, CLINICAL_TRIALS_API_KEY, etc.
+#
+# LLM: use llm.provider: "vertex" with GOOGLE_CLOUD_PROJECT set; or "mock" for no API calls.
+
+system:
+  name: "Aging Cure AI Agent System"
+  version: "2.0.0"
+  max_simulations: 52
+  initial_agent_count: 50
+
+general_agent:
+  goals:
+    - "Orchestrate all simulation agents"
+    - "Find cure from aging (current/new/prospective simulations)"
+    - "Create new AI agents and simulations"
+    - "Search clinical trial data; generate synthetic data when needed"
+  poll_interval_seconds: 60
+  report_aggregation_interval_seconds: 300
+  cure_confidence_threshold: 0.75  # Emit CURE_FINDING when exceeded
+  cure_confidence_use_llm: true   # true = LLM-based plausibility scoring
+  max_agents_cap: null  # null = unlimited; set integer for hard cap
+  tiered_aggregation_threshold: 12   # Use Mount Sinai tiered summarisation when reports exceed this
+  tiered_aggregation_group_size: 10   # Reports per tier-1 group (avoids context window blow-up)
+
+simulation_agent:
+  tasks:
+    - "verify_simulation"
+    - "improve_current"
+    - "look_for_new_data"
+    - "find_cure_solution"
+    - "propose_new_ideas"
+  # Use handoff workflow: verify → improve → research → hypothesise → innovate (sequential)
+  use_handoff_workflow: true
+  poll_interval_seconds: 30
+  search_interval_seconds: 120
+  poll_interval_min: 10
+  poll_interval_max: 120
+
+llm:
+  provider: "vertex"   # google-genai (Gemini) | vertex | mock; set GOOGLE_CLOUD_PROJECT for vertex
+  model: "gemini-2.5-pro"   # or gemini-1.5-flash for lower latency
+  api_key_env: "OPENAI_API_KEY"   # unused for google-genai/vertex
+  timeout_seconds: 60
+  max_retries: 3
+  temperature: 0.3
+  use_cache: true
+  cache_dir: "data/llm_cache"
+  max_concurrent_calls: 2   # max simultaneous LLM requests across all agents
+  calls_per_minute: 8      # global cap across all outbound LLM API attempts
+
+external_apis:
+  clinical_trials_gov:
+    enabled: true
+    base_url: "https://clinicaltrials.gov/api/v2/studies"
+    timeout_seconds: 30
+    max_retries: 2
+  pubmed:
+    enabled: true
+    base_url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
+    timeout_seconds: 30
+    max_retries: 2
+    api_key_env: "NCBI_API_KEY"
+    tool: null
+    email: null
+    requests_per_second: 3.0
+    backoff_min_seconds: 1.0
+    backoff_max_seconds: 10.0
+    cache_ttl_seconds: 86400
+    cache_max_entries: 2048
+  eu_ct_register:
+    enabled: false
+    base_url: "https://www.clinicaltrialsregister.eu/ctr-search/search"
+    timeout_seconds: 30
+  # General web search (Tavily): regulatory news, patient forums, off-label uses
+  tavily:
+    enabled: false
+    api_key_env: "TAVILY_API_KEY"
+    timeout_seconds: 30
+    max_results: 5
+
+rag:
+  enabled: false
+  persist_dir: "data/rag_chroma"
+
+memory:
+  backend: "json"  # json | sqlite
+  path: "data/memory"
+  general_knowledge_path: "data/general_knowledge.json"
+  max_history_per_agent: 100
+
+resilience:
+  circuit_breaker_failure_threshold: 5
+  circuit_breaker_recovery_timeout: 120
+  retry_stop_after_attempt: 3
+  retry_wait_min_seconds: 1
+  retry_wait_max_seconds: 10
+
+logging:
+  level: "INFO"
+  file: "logs/agent_system.log"
+  json_format: false
+  correlation_id_header: "X-Correlation-ID"
+
+metrics:
+  enabled: true
+  port: 9090
+  health_port: 8080   # Kubernetes liveness/readiness: GET :8080/health, GET :8080/ready (0 = disabled)
+
+plugins: {}   # Optional: set agent_dir: "agents" to load custom agent from Python files
+
+data:
+  simulations_dir: "simulations"
+  retrospective_count: 29
+  blinded_count: 23
+  schema_version: "1.0"
+  validate_on_load: true
+
+deployment:
+  graceful_shutdown_timeout_seconds: 30
+  supervisor_interval_seconds: 30   # Active supervisor: ping simulation agents, restart from memory if dead
+  llm_startup_self_test: false       # One-time LLM probe before /ready is set true
+  llm_startup_fail_open: false      # If true, /ready will be true even when LLM probe fails
+
+notifications:
+  # POST CURE_FINDING events to these URLs (e.g. Slack incoming webhook, custom endpoint)
+  cure_finding_webhook_urls: []
+  # Example: ["https://hooks.slack.com/services/XXX/YYY/ZZZ"]

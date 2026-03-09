@@ -1,0 +1,21 @@
+{
+  "id": "sim_notebook_04",
+  "type": "retrospective",
+  "disease_or_focus": "clinical_trial_outcome",
+  "results_known": true,
+  "payload": {
+    "phase": 2,
+    "intervention": "Clinical trial outcome prediction",
+    "outcome_measures": [
+      "trial_success",
+      "AUC",
+      "accuracy"
+    ],
+    "enrollment": 100,
+    "notebook_path": "agents/24_Clinical_Trial_Outcome_Prediction.py"
+  },
+  "metadata": {
+    "source": "python_agent",
+    "notebook_file": "24_Clinical_Trial_Outcome_Prediction.py"
+  }
+}

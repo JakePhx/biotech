@@ -1,0 +1,402 @@
+{
+  "cures": [
+    {
+      "confidence": 0.8,
+      "intervention": "Hypothesis for aging (LLM unavailable)",
+      "meta": {
+        "reports": 21
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "Hypothesis for aging (LLM unavailable)",
+      "meta": {
+        "reports": 21
+      },
+      "source": "general_aggregate"
+    },
+    {
+      "confidence": 0.8,
+      "intervention": "Hypothesis for aging (LLM unavailable)",
+      "meta": {
+        "reports": 21
+      },
+      "source": "general_aggregate"
+    }
+  ],
+  "ideas": [
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven subpopulation",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Adaptive design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven subpopulation",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Adaptive design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven subpopulation",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Adaptive design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven subpopulation",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Adaptive design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven subpopulation",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Adaptive design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven subpopulation",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Adaptive design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven subpopulation",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Adaptive design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven subpopulation",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Adaptive design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Combination therapy",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Biomarker-driven subpopulation",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "Adaptive design",
+      "source_agent": "aggregate"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 8606 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 12039 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 12307 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 12646 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 11512 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 7963 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 12183 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 14183 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 10081 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 9427 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 11378 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 10496 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 10694 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 10492 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 9938 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 10787 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 11972 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 12014 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 11564 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 10726 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 12023 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 9643 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 14196 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 10777 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 13211 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 9863 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 9874 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 11947 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 10735 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 13114 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 11577 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 11709 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 12655 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 12555 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 10387 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 7297 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 10542 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 10668 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 9673 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 15344 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 15897 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 4049 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 14138 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 9024 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 10871 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "[SIM] Processed 10348 token context. Key focus areas: mitochondrial biogenesis, senescent cell clearance, epigenetic drift reversal.",
+      "source_agent": "literature_synthesis"
+    },
+    {
+      "disease": "aging",
+      "idea": "The simulation agent reports reveal a bifurcated landscape of activity, with a minority of agents focused on substantive biomedical research and a majority grappling with technical execution and data management challenges. A prominent theme among the more successful",
+      "source_agent": "literature_synthesis"
+    }
+  ],
+  "simulations_index": [],
+  "trends": []
+}

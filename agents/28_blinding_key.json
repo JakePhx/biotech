@@ -1,0 +1,12 @@
+{
+  "phase": "feature_A",
+  "study_type": "feature_B",
+  "allocation": "feature_C",
+  "intervention_type": "feature_D",
+  "masking": "feature_E",
+  "comparator_group": "feature_F",
+  "enrollment": "feature_G",
+  "sponsor_type": "feature_H",
+  "condition": "feature_I",
+  "primary_purpose": "feature_J"
+}

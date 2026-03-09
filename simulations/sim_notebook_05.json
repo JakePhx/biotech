@@ -1,0 +1,21 @@
+{
+  "id": "sim_notebook_05",
+  "type": "retrospective",
+  "disease_or_focus": "cardiovascular",
+  "results_known": true,
+  "payload": {
+    "phase": 2,
+    "intervention": "Framingham 10-year CHD risk prediction",
+    "outcome_measures": [
+      "CHD_risk",
+      "AUC",
+      "calibration"
+    ],
+    "enrollment": 100,
+    "notebook_path": "agents/25_Framingham_CHD_Prediction.py"
+  },
+  "metadata": {
+    "source": "python_agent",
+    "notebook_file": "25_Framingham_CHD_Prediction.py"
+  }
+}

@@ -1,0 +1,89 @@
+# Demo config for video capture: fewer agents, shorter poll intervals
+# Use: python scripts/run_demo_for_video.py
+# Or:  python -m src.main  with config_path=config/demo_video.yaml (and 5 sims in simulations/)
+
+system:
+  name: "Aging Cure AI Agent System"
+  version: "2.0.0"
+  max_simulations: 5
+  initial_agent_count: 5
+
+general_agent:
+  poll_interval_seconds: 25
+  report_aggregation_interval_seconds: 60
+  cure_confidence_threshold: 0.75
+  cure_confidence_use_llm: false
+  max_agents_cap: 5
+  tiered_aggregation_threshold: 12
+  tiered_aggregation_group_size: 10
+
+simulation_agent:
+  use_handoff_workflow: true
+  poll_interval_seconds: 15
+  search_interval_seconds: 60
+  poll_interval_min: 10
+  poll_interval_max: 120
+
+llm:
+  provider: "mock"
+  model: "gpt-4o-mini"
+  api_key_env: "OPENAI_API_KEY"
+  timeout_seconds: 60
+  max_retries: 3
+  temperature: 0.3
+  use_cache: true
+  cache_dir: "data/llm_cache"
+  calls_per_minute: 20
+
+external_apis:
+  clinical_trials_gov:
+    enabled: true
+    base_url: "https://clinicaltrials.gov/api/v2/studies"
+    timeout_seconds: 30
+    max_retries: 2
+  pubmed:
+    enabled: true
+    base_url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
+    timeout_seconds: 30
+    max_retries: 2
+  eu_ct_register:
+    enabled: false
+  tavily:
+    enabled: false
+
+rag:
+  enabled: false
+  persist_dir: "data/rag_chroma"
+
+memory:
+  backend: "json"
+  path: "data/memory"
+  general_knowledge_path: "data/general_knowledge.json"
+  max_history_per_agent: 100
+
+resilience:
+  circuit_breaker_failure_threshold: 5
+  circuit_breaker_recovery_timeout: 120
+  retry_stop_after_attempt: 3
+  retry_wait_min_seconds: 1
+  retry_wait_max_seconds: 10
+
+logging:
+  level: "INFO"
+  file: "logs/agent_system.log"
+  json_format: false
+
+metrics:
+  enabled: true
+  port: 9090
+  health_port: 8080
+
+plugins: {}
+data:
+  simulations_dir: "simulations"
+  validate_on_load: true
+deployment:
+  graceful_shutdown_timeout_seconds: 30
+  supervisor_interval_seconds: 30
+notifications:
+  cure_finding_webhook_urls: []

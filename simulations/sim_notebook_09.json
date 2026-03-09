@@ -1,0 +1,21 @@
+{
+  "id": "sim_notebook_09",
+  "type": "blinded",
+  "disease_or_focus": "adverse_events",
+  "results_known": false,
+  "payload": {
+    "phase": 2,
+    "intervention": "Adverse event prediction from clinical trial data",
+    "outcome_measures": [
+      "adverse_event",
+      "AUC",
+      "sensitivity"
+    ],
+    "enrollment": 100,
+    "notebook_path": "agents/29_Adverse_Event_Prediction.py"
+  },
+  "metadata": {
+    "source": "python_agent",
+    "notebook_file": "29_Adverse_Event_Prediction.py"
+  }
+}

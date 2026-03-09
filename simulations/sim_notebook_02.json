@@ -1,0 +1,21 @@
+{
+  "id": "sim_notebook_02",
+  "type": "retrospective",
+  "disease_or_focus": "psilocybin_cardiac",
+  "results_known": true,
+  "payload": {
+    "phase": 2,
+    "intervention": "Psilocybin Phase I heart rate prediction",
+    "outcome_measures": [
+      "HR_change",
+      "R2",
+      "MAE"
+    ],
+    "enrollment": 100,
+    "notebook_path": "agents/22_Psilocybin_HeartRate_Prediction.py"
+  },
+  "metadata": {
+    "source": "python_agent",
+    "notebook_file": "22_Psilocybin_HeartRate_Prediction.py"
+  }
+}

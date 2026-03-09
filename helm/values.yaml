@@ -1,0 +1,36 @@
+replicaCount: 1
+image:
+  repository: aging-cure-agents
+  tag: latest
+  pullPolicy: IfNotPresent
+
+config:
+  # Override settings via env or mounted config
+  existingSecret: ""
+  env: []
+  # - name: OPENAI_API_KEY
+  #   valueFrom:
+  #     secretKeyRef:
+  #       name: agent-secrets
+  #       key: openai-api-key
+
+resources:
+  limits:
+    memory: 2Gi
+  requests:
+    memory: 512Mi
+
+metrics:
+  enabled: true
+  serviceMonitor: false
+
+persistence:
+  enabled: true
+  data:
+    size: 5Gi
+  logs:
+    size: 2Gi
+
+service:
+  type: ClusterIP
+  port: 9090  # Prometheus metrics

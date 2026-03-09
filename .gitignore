@@ -1,0 +1,39 @@
+# Credentials — NEVER commit the actual key
+
+# Environment — contains real secrets, use .env.example instead
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Data generated at runtime
+data/general_knowledge.json
+data/llm_cache/
+data/memory/
+logs/
+
+# Model artifacts (regenerated on run)
+agents/*.pkl
+agents/*.png
+agents/*.csv
+agents/logs/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test cache
+.pytest_cache/
+pytest-cache-files-*/
+
+# Credentials placeholder IS committed (instructions only)
+# Once you replace with a real key, add it back to gitignore:
+# credentials/service-account.json

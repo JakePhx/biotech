@@ -1,0 +1,22 @@
+{
+  "id": "sim_notebook_08",
+  "type": "blinded",
+  "disease_or_focus": "covid19",
+  "results_known": false,
+  "payload": {
+    "phase": 2,
+    "intervention": "COVID-19 trial success prediction v2 (enhanced)",
+    "outcome_measures": [
+      "trial_success",
+      "AUC",
+      "precision",
+      "recall"
+    ],
+    "enrollment": 100,
+    "notebook_path": "agents/28_COVID_Trial_Success_Prediction_v2.py"
+  },
+  "metadata": {
+    "source": "python_agent",
+    "notebook_file": "28_COVID_Trial_Success_Prediction_v2.py"
+  }
+}

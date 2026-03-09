@@ -1,0 +1,22 @@
+{
+  "id": "sim_notebook_01",
+  "type": "retrospective",
+  "disease_or_focus": "mortality",
+  "results_known": true,
+  "payload": {
+    "phase": 2,
+    "intervention": "MIMIC-III in-hospital mortality prediction",
+    "outcome_measures": [
+      "mortality",
+      "ROC-AUC",
+      "sensitivity",
+      "specificity"
+    ],
+    "enrollment": 100,
+    "notebook_path": "agents/21_MIMIC_III_Mortality_Prediction.py"
+  },
+  "metadata": {
+    "source": "python_agent",
+    "notebook_file": "21_MIMIC_III_Mortality_Prediction.py"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "sim_notebook_03",
+  "type": "retrospective",
+  "disease_or_focus": "toxicity",
+  "results_known": true,
+  "payload": {
+    "phase": 2,
+    "intervention": "Tox21 NR-AR toxicity prediction",
+    "outcome_measures": [
+      "toxicity_flag",
+      "AUC",
+      "precision"
+    ],
+    "enrollment": 100,
+    "notebook_path": "agents/23_Toxicity_Prediction.py"
+  },
+  "metadata": {
+    "source": "python_agent",
+    "notebook_file": "23_Toxicity_Prediction.py"
+  }
+}

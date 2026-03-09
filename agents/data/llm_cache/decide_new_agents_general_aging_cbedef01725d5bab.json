@@ -1,0 +1,1 @@
+{"response": "{\"recommend_new\": true, \"reason\": \"Despite existing agents covering aging interventions, there are no known cure hypotheses, indicating a significant gap in exploring specific therapeutic targets.\", \"description\": {\"disease_or_focus\": \"Aging-related diseases\", \"phase\": 1, \"intervention\": \"Novel therapeutic targets\"}}", "task": "decide_new_agents"}

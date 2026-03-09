@@ -1,0 +1,2 @@
+# Place 52 clinical trial simulation files here (JSON).
+# Expected keys per file: id, type (retrospective|blinded), disease_or_focus, payload, metadata, results_known.
